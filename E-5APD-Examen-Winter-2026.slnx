@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="A_FoutenZoeken/A_FoutenZoeken.csproj" />
+  <Project Path="B1_Ticketkassa/B1_Ticketkassa.csproj" />
+  <Project Path="B2_Gokkast/B2_Gokkast.csproj" />
+  <Project Path="B3_Piramides/B3_Piramides.csproj" />
+  <Project Path="B4_GeheimeCode/B4_GeheimeCode.csproj" />
+</Solution>
